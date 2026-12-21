@@ -14,6 +14,8 @@ O que tem na pasta
 - Dois PDFs: Regimento Interno e Lei de Utilidade Pública.
 - Sete imagens .png: logo oficial (duas versões) e as cinco silhuetas da identidade visual.
 - formatura-2026.jpg: foto da formatura da 22ª turma.
+- capa-plp-2026.jpg, capa-plp-2025.jpg e capa-plp-2024.jpg: fotos de capa dos cursos.
+- premio-darcy-ribeiro.jpg: foto da notícia do Prêmio Darcy Ribeiro.
 - Todos os arquivos ficam soltos, sem subpastas, para facilitar o envio ao GitHub.
 
 Observações

@@ -23,9 +23,12 @@ body{margin:0}
 .nav{display:none !important}
 .mnu-chk:checked ~ .nav{display:flex !important;flex-direction:column;margin:12px 0 4px !important;gap:4px !important}
 .nav a{min-height:48px !important;padding:0 16px !important;font-size:16px}
-.topo-in{padding:0 20px !important}
-.topo-in span{display:none}
-.topo-in nav{width:100%;flex-wrap:nowrap !important;justify-content:space-between;gap:0 8px !important;font-size:13px}
+.topo-in{padding:4px 20px !important}
+.topo-in > span{display:none}
+.rede span{display:none}
+.rede{width:40px;padding:0 !important;justify-content:center}
+.topo-in nav{width:100%;flex-wrap:nowrap !important;justify-content:flex-start;gap:8px !important}
+.topo-in nav > a:last-child{margin-left:auto}
 h1,h2,h3{overflow-wrap:anywhere}
 .pg-hero{padding:20px 20px 32px !important}
 .hero-box{padding:28px 22px !important;gap:24px !important;border-radius:24px !important}
@@ -51,6 +54,18 @@ html{scroll-behavior:smooth}
 <body>
 <div style="background: #FFFFFF; color: #1B2A20; font-family: 'Inter', system-ui, sans-serif; font-size: 17px; line-height: 1.6">
 
+<div class="top" style="background: #016430; color: #FFFFFF; font-size: 14px">
+<div class="topo-in" style="max-width: 1200px; margin: 0 auto; padding: 6px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px">
+<span>Instituto Plena Cidadania · Sorocaba/SP</span>
+<nav aria-label="Redes sociais" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<a class="rede" href="https://www.instagram.com/plenu_cidadania/" target="_blank" rel="noopener" aria-label="Instagram do PLENU" title="Instagram" style="display: inline-flex; align-items: center; gap: 8px; box-sizing: border-box; min-height: 40px; padding: 0 14px 0 11px; border: 1.5px solid rgba(255, 255, 255, 0.55); border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 13px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7l1.5-3h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/></svg><span>Instagram</span></a>
+<a class="rede" href="https://www.facebook.com/plenu.cidadania?locale=pt_BR" target="_blank" rel="noopener" aria-label="Facebook do PLENU" title="Facebook" style="display: inline-flex; align-items: center; gap: 8px; box-sizing: border-box; min-height: 40px; padding: 0 14px 0 11px; border: 1.5px solid rgba(255, 255, 255, 0.55); border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 13px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 14.2c2.4.5 4 2.6 4 5.8"/></svg><span>Facebook</span></a>
+<a class="rede" aria-disabled="true" aria-label="LinkedIn do PLENU (link a definir)" title="LinkedIn (link a definir)" style="display: inline-flex; align-items: center; gap: 8px; box-sizing: border-box; min-height: 40px; padding: 0 14px 0 11px; border: 1.5px solid rgba(255, 255, 255, 0.55); border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 13px; opacity: 0.6"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/><path d="M3 13h18"/></svg><span>LinkedIn</span></a>
+<a class="rede" href="https://wa.me/5515981102327" target="_blank" rel="noopener" aria-label="WhatsApp do PLENU" title="WhatsApp" style="display: inline-flex; align-items: center; gap: 8px; box-sizing: border-box; min-height: 40px; padding: 0 14px 0 11px; border: 1.5px solid rgba(255, 255, 255, 0.55); border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 13px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-9l-5 4v-4H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg><span>WhatsApp</span></a>
+<a href="index.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px 0 10px; text-decoration: none; font-weight: 600">Entrar</a>
+</nav>
+</div>
+</div>
 <header style="border-bottom: 4px solid #B5D99C">
 <div class="hdr-in" style="max-width: 1200px; margin: 0 auto; padding: 24px 24px 12px; display: flex; flex-direction: column; gap: 12px">
 <input type="checkbox" id="mnu" class="mnu-chk" aria-label="Abrir ou fechar o menu">
@@ -86,8 +101,17 @@ html{scroll-behavior:smooth}
 <p style="margin: 0; font-size: 19px; max-width: 720px">Notícias, formações e ações do PLENU.</p>
 </div>
 </section>
-<section style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 88px">
-<h2 style="margin: 0 0 20px; font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.2; color: #016430">Últimas publicações</h2>
+<section style="max-width: 1200px; margin: 0 auto; padding: 32px 24px 0">
+<nav aria-label="Categorias do blog" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<span style="font-weight: 600; margin-right: 4px">Categorias:</span>
+<a href="#publicacoes" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #EEF6E7; color: #016430; font-weight: 600; text-decoration: none">Todas</a>
+<a href="#premios" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #EEF6E7; color: #016430; font-weight: 600; text-decoration: none">Prêmios</a>
+<a href="#inscricoes" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #EEF6E7; color: #016430; font-weight: 600; text-decoration: none">Inscrições</a>
+<a href="#formatura" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #EEF6E7; color: #016430; font-weight: 600; text-decoration: none">Formatura</a>
+</nav>
+</section>
+<section style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 0">
+<h2 id="publicacoes" style="margin: 0 0 20px; font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.2; color: #016430">Últimas publicações</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px">
 <a class="card" href="Blog.html" style="min-width: 0; min-height: 150px; box-sizing: border-box; border: 1.5px solid #D5E6C8; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; text-decoration: none; color: #1B2A20">
 <span style="align-self: flex-start; background: #B5D99C; color: #016430; font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 999px">10 de dez.</span>
@@ -134,6 +158,109 @@ html{scroll-behavior:smooth}
 <span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.3">Ocupar a Cidade, Transformar a Realidade: A Vivência das Promotoras Legais Populares em Agosto</span>
 <span style="font-weight: 600; font-size: 15px; color: #016430">Ler notícia →</span>
 </a>
+<a class="card" href="Blog.html" style="min-width: 0; min-height: 150px; box-sizing: border-box; border: 1.5px solid #D5E6C8; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; text-decoration: none; color: #1B2A20">
+<span style="align-self: flex-start; background: #B5D99C; color: #016430; font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 999px">9 de set.</span>
+<span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.3">Pela garantia de direitos: os caminhos e encontros da Formação de Promotoras Legais Populares</span>
+<span style="font-weight: 600; font-size: 15px; color: #016430">Ler notícia →</span>
+</a>
+<a class="card" href="Blog.html" style="min-width: 0; min-height: 150px; box-sizing: border-box; border: 1.5px solid #D5E6C8; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; text-decoration: none; color: #1B2A20">
+<span style="align-self: flex-start; background: #B5D99C; color: #016430; font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 999px">10 de ago.</span>
+<span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.3">Semear Direitos, Fortalecer Redes: A Mobilização para a 22ª Formação de PLPs em Sorocaba</span>
+<span style="font-weight: 600; font-size: 15px; color: #016430">Ler notícia →</span>
+</a>
+<a class="card" href="Blog.html" style="min-width: 0; min-height: 150px; box-sizing: border-box; border: 1.5px solid #D5E6C8; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; text-decoration: none; color: #1B2A20">
+<span style="align-self: flex-start; background: #B5D99C; color: #016430; font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 999px">7 de ago.</span>
+<span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.3">Agosto Lilás: Conheça os caminhos de acolhimento e proteção à mulher em Sorocaba</span>
+<span style="font-weight: 600; font-size: 15px; color: #016430">Ler notícia →</span>
+</a>
+<a class="card" href="Blog.html" style="min-width: 0; min-height: 150px; box-sizing: border-box; border: 1.5px solid #D5E6C8; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; text-decoration: none; color: #1B2A20">
+<span style="align-self: flex-start; background: #B5D99C; color: #016430; font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 999px">5 de ago.</span>
+<span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.3">Sessão Solene marca o início da 22ª Turma de Promotoras Legais Populares em Sorocaba</span>
+<span style="font-weight: 600; font-size: 15px; color: #016430">Ler notícia →</span>
+</a>
+<a class="card" href="Blog.html" style="min-width: 0; min-height: 150px; box-sizing: border-box; border: 1.5px solid #D5E6C8; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; text-decoration: none; color: #1B2A20">
+<span style="align-self: flex-start; background: #B5D99C; color: #016430; font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 999px">24 de jul.</span>
+<span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.3">Sessão Solene: Aula Magna</span>
+<span style="font-weight: 600; font-size: 15px; color: #016430">Ler notícia →</span>
+</a>
+<a class="card" href="Blog.html" style="min-width: 0; min-height: 150px; box-sizing: border-box; border: 1.5px solid #D5E6C8; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; text-decoration: none; color: #1B2A20">
+<span style="align-self: flex-start; background: #B5D99C; color: #016430; font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 999px">17 de jul.</span>
+<span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.3">O Caminho da Autonomia: Como Redes de Proteção e Novas Oportunidades Estão Transformando a Vida das Brasileiras</span>
+<span style="font-weight: 600; font-size: 15px; color: #016430">Ler notícia →</span>
+</a>
+<a class="card" href="Blog.html" style="min-width: 0; min-height: 150px; box-sizing: border-box; border: 1.5px solid #D5E6C8; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; text-decoration: none; color: #1B2A20">
+<span style="align-self: flex-start; background: #B5D99C; color: #016430; font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 999px">3 de jul.</span>
+<span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.3">Da Favela para o Mundo: A Voz Insubmissa de Carolina Maria de Jesus</span>
+<span style="font-weight: 600; font-size: 15px; color: #016430">Ler notícia →</span>
+</a>
+<a class="card" href="Blog.html" style="min-width: 0; min-height: 150px; box-sizing: border-box; border: 1.5px solid #D5E6C8; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; text-decoration: none; color: #1B2A20">
+<span style="align-self: flex-start; background: #B5D99C; color: #016430; font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 999px">9 de jun.</span>
+<span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.3">Instituto Plenu participa de roda de conversa sobre prevenção ao abuso e à exploração sexual infantojuvenil e crimes na internet</span>
+<span style="font-weight: 600; font-size: 15px; color: #016430">Ler notícia →</span>
+</a>
+<a class="card" href="Blog.html" style="min-width: 0; min-height: 150px; box-sizing: border-box; border: 1.5px solid #D5E6C8; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; text-decoration: none; color: #1B2A20">
+<span style="align-self: flex-start; background: #B5D99C; color: #016430; font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 999px">18 de mai.</span>
+<span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.3">18 de Maio: Dia da Luta Antimanicomial e a Defesa do Cuidado em Liberdade</span>
+<span style="font-weight: 600; font-size: 15px; color: #016430">Ler notícia →</span>
+</a>
+<a class="card" href="Blog.html" style="min-width: 0; min-height: 150px; box-sizing: border-box; border: 1.5px solid #D5E6C8; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; text-decoration: none; color: #1B2A20">
+<span style="align-self: flex-start; background: #B5D99C; color: #016430; font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 999px">18 de mai.</span>
+<span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.3">18 de Maio: Combate ao Abuso e à Exploração Sexual de Crianças e Adolescentes</span>
+<span style="font-weight: 600; font-size: 15px; color: #016430">Ler notícia →</span>
+</a>
+<a class="card" href="Blog.html" style="min-width: 0; min-height: 150px; box-sizing: border-box; border: 1.5px solid #D5E6C8; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; text-decoration: none; color: #1B2A20">
+<span style="align-self: flex-start; background: #B5D99C; color: #016430; font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 999px">4 de mai.</span>
+<span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.3">Mulheres, Memória e Resistência: um encontro necessário sobre democracia e direitos humanos em Sorocaba</span>
+<span style="font-weight: 600; font-size: 15px; color: #016430">Ler notícia →</span>
+</a>
+</div>
+</section>
+<section style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 0">
+<h2 id="premios" style="margin: 0 0 8px; font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.2; color: #016430">Prêmios</h2>
+<p style="margin: 0 0 20px; color: #3F5146">Publicações da categoria Prêmios.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px">
+<a class="card" href="Post-PremioDarcyRibeiro.html" style="min-width: 0; min-height: 150px; box-sizing: border-box; border: 1.5px solid #D5E6C8; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; text-decoration: none; color: #1B2A20">
+<span style="align-self: flex-start; background: #B5D99C; color: #016430; font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 999px">19 de mai. de 2023</span>
+<span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.3">Prêmio Darcy Ribeiro contempla curso de promotoras populares</span>
+<span style="font-weight: 600; font-size: 15px; color: #016430">Ler notícia →</span>
+</a>
+</div>
+</section>
+<section style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 0">
+<h2 id="inscricoes" style="margin: 0 0 8px; font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.2; color: #016430">Inscrições</h2>
+<p style="margin: 0 0 20px; color: #3F5146">Publicações da categoria Inscrições.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px">
+<a class="card" href="Blog.html" style="min-width: 0; min-height: 150px; box-sizing: border-box; border: 1.5px solid #D5E6C8; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; text-decoration: none; color: #1B2A20">
+<span style="align-self: flex-start; background: #B5D99C; color: #016430; font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 999px">25 de mai. de 2023</span>
+<span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.3">Abertas as inscrições para o 19º Curso Promotoras Legais Populares de Sorocaba, Benedita da Silva</span>
+<span style="font-weight: 600; font-size: 15px; color: #016430">Ler notícia →</span>
+</a>
+<a class="card" href="Blog.html" style="min-width: 0; min-height: 150px; box-sizing: border-box; border: 1.5px solid #D5E6C8; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; text-decoration: none; color: #1B2A20">
+<span style="align-self: flex-start; background: #B5D99C; color: #016430; font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 999px">24 de mai. de 2023</span>
+<span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.3">15º Curso Promotoras Legais Populares de Sorocaba</span>
+<span style="font-weight: 600; font-size: 15px; color: #016430">Ler notícia →</span>
+</a>
+<a class="card" href="Blog.html" style="min-width: 0; min-height: 150px; box-sizing: border-box; border: 1.5px solid #D5E6C8; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; text-decoration: none; color: #1B2A20">
+<span style="align-self: flex-start; background: #B5D99C; color: #016430; font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 999px">24 de mai. de 2023</span>
+<span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.3">Inscrições abertas curso Promotoras Legais 2016</span>
+<span style="font-weight: 600; font-size: 15px; color: #016430">Ler notícia →</span>
+</a>
+</div>
+</section>
+<section style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 88px">
+<h2 id="formatura" style="margin: 0 0 8px; font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.2; color: #016430">Formatura</h2>
+<p style="margin: 0 0 20px; color: #3F5146">Publicações da categoria Formatura.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px">
+<a class="card" href="Blog.html" style="min-width: 0; min-height: 150px; box-sizing: border-box; border: 1.5px solid #D5E6C8; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; text-decoration: none; color: #1B2A20">
+<span style="align-self: flex-start; background: #B5D99C; color: #016430; font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 999px">30 de mai. de 2023</span>
+<span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.3">Convite Entrega de Certificados</span>
+<span style="font-weight: 600; font-size: 15px; color: #016430">Ler notícia →</span>
+</a>
+<a class="card" href="Blog.html" style="min-width: 0; min-height: 150px; box-sizing: border-box; border: 1.5px solid #D5E6C8; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; text-decoration: none; color: #1B2A20">
+<span style="align-self: flex-start; background: #B5D99C; color: #016430; font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 999px">24 de mai. de 2023</span>
+<span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.3">Formandas das Promotoras Legais Populares 2016 são homenageadas na Câmara de Sorocaba</span>
+<span style="font-weight: 600; font-size: 15px; color: #016430">Ler notícia →</span>
+</a>
 </div>
 </section>
 
@@ -145,10 +272,7 @@ html{scroll-behavior:smooth}
 <img src="logo-verde.png" alt="PLENU – Instituto Plena Cidadania" style="height: 76px; width: auto; max-width: 100%; object-fit: contain; display: block; align-self: flex-start; margin-left: -16px">
 <span>CNPJ 07.197.599/0001-44 · Sorocaba/SP</span>
 </div>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 28px">
-<a href="https://www.instagram.com/plenu_cidadania/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 600">Instagram @plenu_cidadania</a>
 <a href="index.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 600">Voltar à página inicial</a>
-</div>
 </div>
 <div style="max-width: 1200px; margin: 0 auto; padding: 20px 24px 32px; border-top: 1px solid #8FBF74; font-size: 14px; color: #0B3A1F">© 2026 PLENU – Instituto Plena Cidadania. Todos os direitos reservados. Desenvolvido por <a href="https://wa.me/5519997785819" target="_blank" rel="noopener" style="font-weight: 600; padding: 12px 0">Camila Marrau</a>.</div>
 </footer>
