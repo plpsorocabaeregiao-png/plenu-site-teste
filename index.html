@@ -9,6 +9,35 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Poppins:wght@500;600;700;800&amp;display=swap">
 <style>
 body{margin:0}
+/*cel*/
+.mnu-chk,.mnu-btn{display:none}
+@media (max-width: 760px){
+.sil{display:none !important}
+.hdr-in{padding:12px 20px !important;gap:0 !important}
+[data-marca]{flex-wrap:nowrap !important;align-items:center !important}
+[data-marca] img{height:52px !important}
+.mnu-chk{display:block;position:absolute;opacity:0;width:1px;height:1px;margin:0}
+.mnu-btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 18px;border:2px solid #016430;border-radius:999px;background:#FFFFFF;color:#016430;font-family:'Poppins',sans-serif;font-weight:600;font-size:15px;cursor:pointer}
+.mnu-chk:checked ~ [data-marca] .mnu-btn{background:#016430;color:#FFFFFF}
+.mnu-chk:focus-visible ~ [data-marca] .mnu-btn{outline:3px solid #8CC870;outline-offset:2px}
+.nav{display:none !important}
+.mnu-chk:checked ~ .nav{display:flex !important;flex-direction:column;margin:12px 0 4px !important;gap:4px !important}
+.nav a{min-height:48px !important;padding:0 16px !important;font-size:16px}
+.topo-in{padding:0 20px !important}
+.topo-in span{display:none}
+.topo-in nav{width:100%;flex-wrap:nowrap !important;justify-content:space-between;gap:0 8px !important;font-size:13px}
+h1,h2,h3{overflow-wrap:anywhere}
+.pg-hero{padding:20px 20px 32px !important}
+.hero-box{padding:28px 22px !important;gap:24px !important;border-radius:24px !important}
+.hero-box .btn{flex:1 1 100%;justify-content:center;text-align:center;box-sizing:border-box;padding:6px 14px !important}
+section[id]{padding-top:56px !important}
+[aria-label="O PLENU em números"] > div{gap:12px !important}
+[aria-label="O PLENU em números"] > div > div{flex:1 1 40% !important;padding:16px !important;border-radius:20px !important}
+[aria-label="O PLENU em números"] > div > div > div:first-child{font-size:26px !important}
+#biblioteca .card{min-height:112px !important}
+#noticias .card > span:first-child{height:88px !important}
+}
+/*fim-cel*/
 @media (max-width: 700px){.sil{display:none}}
 a{color:#016430}a:hover{color:#014D25}
 .nav a{text-decoration:none;color:#1B2A20;border-radius:999px}
@@ -24,7 +53,7 @@ html{scroll-behavior:smooth}
 <div style="background: #FFFFFF; color: #1B2A20; font-family: 'Inter', system-ui, sans-serif; font-size: 17px; line-height: 1.55">
 
 <div class="top" style="background: #016430; color: #FFFFFF; font-size: 14px">
-<div style="max-width: 1200px; margin: 0 auto; padding: 4px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px">
+<div class="topo-in" style="max-width: 1200px; margin: 0 auto; padding: 4px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px">
 <span>Instituto Plena Cidadania · Sorocaba/SP</span>
 <nav aria-label="Redes sociais" style="display: flex; flex-wrap: wrap; gap: 4px 20px">
 <a href="https://www.instagram.com/plenu_cidadania/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; text-decoration: none">Instagram</a>
@@ -37,10 +66,12 @@ html{scroll-behavior:smooth}
 </div>
 
 <header style="border-bottom: 4px solid #B5D99C">
-<div style="max-width: 1200px; margin: 0 auto; padding: 24px 24px 12px; display: flex; flex-direction: column; gap: 12px">
+<div class="hdr-in" style="max-width: 1200px; margin: 0 auto; padding: 24px 24px 12px; display: flex; flex-direction: column; gap: 12px">
+<input type="checkbox" id="mnu" class="mnu-chk" aria-label="Abrir ou fechar o menu">
 <div data-marca style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 32px">
 <a href="index.html" aria-label="PLENU, página inicial" style="display: inline-flex"><img src="logo.png" alt="PLENU – Instituto Plena Cidadania" style="height: 76px; width: auto; display: block"></a>
 <div class="sil" aria-hidden="true" style="display: flex; align-items: flex-end; gap: 8px"><img src="estrela.png" alt="" style="height: 42px; width: auto; display: block"><img src="homem.png" alt="" style="height: 84px; width: auto; display: block"><img src="mae.png" alt="" style="height: 84px; width: auto; display: block"><img src="mulher.png" alt="" style="height: 84px; width: auto; display: block"><img src="baloes.png" alt="" style="height: 96px; width: auto; display: block"></div>
+<label for="mnu" class="mnu-btn"><svg width="18" height="14" viewBox="0 0 18 14" aria-hidden="true"><path d="M0 1h18M0 7h18M0 13h18" stroke="currentColor" stroke-width="2" fill="none"/></svg>Menu</label>
 </div>
 <nav class="nav" aria-label="Menu principal" style="display: flex; flex-wrap: wrap; gap: 2px 4px; margin-left: -14px; font-family: 'Poppins', sans-serif; font-weight: 500; font-size: 15px">
 <a href="index.html" aria-current="page" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; background: #016430; color: #FFFFFF">Página inicial</a>
@@ -59,7 +90,7 @@ html{scroll-behavior:smooth}
 <main>
 
 <section style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 0">
-<div style="background: #EEF6E7; border-radius: 32px; padding: 48px; display: flex; flex-wrap: wrap; align-items: center; gap: 40px">
+<div class="hero-box" style="background: #EEF6E7; border-radius: 32px; padding: 48px; display: flex; flex-wrap: wrap; align-items: center; gap: 40px">
 <div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
 <p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 2.5px; color: #016430">CIDADANIA. DIREITOS. TRANSFORMAÇÃO.</p>
 <h1 style="margin: 0; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: clamp(34px, 4.6vw, 58px); line-height: 1.08; color: #016430">Uma trajetória de compromisso com os direitos humanos</h1>
