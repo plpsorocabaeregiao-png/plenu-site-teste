@@ -12,6 +12,7 @@ O que tem na pasta
   AtaConselhoFiscal, RegimentoInterno, UtilidadePublica).
 - Programas e as 25 páginas de programas (Programa.html é o Bolsa Família; as demais começam com Prog-).
 - docs/: PDFs do Regimento Interno e da Lei de Utilidade Pública.
+- img/: logo oficial e as cinco silhuetas da identidade visual.
 
 Observações
 - As fontes Poppins e Inter são carregadas da internet (Google Fonts).
