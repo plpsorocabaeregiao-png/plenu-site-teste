@@ -1,0 +1,21 @@
+SITE PLENU - NOVO LAYOUT (código-fonte)
+
+Como abrir
+1. Extraia a pasta do arquivo .zip.
+2. Dê dois cliques em index.html. O site abre no navegador.
+3. Use o menu para navegar entre as páginas.
+
+O que tem na pasta
+- index.html: página inicial.
+- Blog, Portfolio, Cursos, Arquivos, PA, Biblioteca: abas do menu.
+- Transparencia e as páginas internas (Dirigentes, Atas, Contratos, Prefeitura, RP10, PrestacaoContas,
+  AtaConselhoFiscal, RegimentoInterno, UtilidadePublica).
+- Programas e as 25 páginas de programas (Programa.html é o Bolsa Família; as demais começam com Prog-).
+- docs/: PDFs do Regimento Interno e da Lei de Utilidade Pública.
+
+Observações
+- As fontes Poppins e Inter são carregadas da internet (Google Fonts).
+- Os documentos em PDF da Transparência e da Biblioteca abrem do endereço atual em plenu.org.br.
+- Os espaços "Foto ..." são reservados para as fotos do PLENU.
+- Este código não é colado no editor do Wix. Ele serve para abrir no navegador, hospedar em outro
+  serviço ou orientar a montagem das páginas no Wix.
