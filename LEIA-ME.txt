@@ -11,8 +11,9 @@ O que tem na pasta
 - Transparencia e as páginas internas (Dirigentes, Atas, Contratos, Prefeitura, RP10, PrestacaoContas,
   AtaConselhoFiscal, RegimentoInterno, UtilidadePublica).
 - Programas e as 25 páginas de programas (Programa.html é o Bolsa Família; as demais começam com Prog-).
-- docs/: PDFs do Regimento Interno e da Lei de Utilidade Pública.
-- img/: logo oficial e as cinco silhuetas da identidade visual.
+- Dois PDFs: Regimento Interno e Lei de Utilidade Pública.
+- Sete imagens .png: logo oficial (duas versões) e as cinco silhuetas da identidade visual.
+- Todos os arquivos ficam soltos, sem subpastas, para facilitar o envio ao GitHub.
 
 Observações
 - As fontes Poppins e Inter são carregadas da internet (Google Fonts).
